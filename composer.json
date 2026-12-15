@@ -1,0 +1,12 @@
+{
+    "name": "itpc/attendance",
+    "authors": [
+        {
+            "name": "berto1990",
+            "email": "plazajuebrt@gmail.com"
+        }
+    ],
+    "require": {
+        "hafizasifali/zkteco-php": "dev-main"
+    }
+}
